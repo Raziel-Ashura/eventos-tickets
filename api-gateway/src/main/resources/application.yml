@@ -3,6 +3,13 @@ server:
 spring:
   application:
     name: api-gateway
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: https://login.microsoftonline.com/62e7dc0a-2a01-4a52-b62d-7534a8922016/v2.0
+          audiences:
+            - 74ab9861-d5e8-4b71-a3d4-7cc5cfa70746
   cloud:
     gateway:
       routes:
