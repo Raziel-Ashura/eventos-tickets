@@ -1,4 +1,4 @@
-# EventosTickets — Etapa 1
+# EventosTickets
 
 Proyecto académico de **tres microservicios independientes** con Spring Boot 3.4.4, Java 21, PostgreSQL y API Gateway. **No incluye todavía** PDF, EFS, S3, Docker Hub ni despliegue EC2.
 
